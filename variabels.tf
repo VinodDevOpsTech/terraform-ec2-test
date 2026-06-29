@@ -16,11 +16,12 @@ variable "environment" {
     default = "dev"
 }
 
-/* variable "component" {
+variable "component" {
     type = string
+    default = "testing"
 
 }
- */
+
 variable "instance_type" {
     default = "t3.micro"
     type = string
@@ -33,10 +34,13 @@ variable "instance_type" {
 
 variable "sg_ids" {
     type = list
+    default = ["sg-0c7360b7626248de7"]
 }
 
 # Optional
 variable "ec2_tags" {
-    default = {}
+    default = {
+        Purpose = "module-demo"
+    }
     type = map
 }
