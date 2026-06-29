@@ -8,19 +8,19 @@ variable "ami_id" {
 
 variable "project" {
     type = string
-
+    default = "roboshop"
 }
 
 variable "environment" {
     type = string
-
+    default = "dev"
 }
 
-variable "component" {
+/* variable "component" {
     type = string
 
 }
-
+ */
 variable "instance_type" {
     default = "t3.micro"
     type = string

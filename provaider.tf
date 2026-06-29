@@ -9,7 +9,7 @@ terraform {
 
     # remote state storage location
     backend "s3" {
-        bucket         = "remote-state-dev-maxdevopstech"
+        bucket         = "remote-state-maxdevopstech"
         key            = "remote-state-maxdevopstech.tfstate"
         region         = "us-east-1"
         encrypt        = true
